@@ -44,9 +44,16 @@ def make_initial_state() -> State:
         Guitar(
             "Explorer",
             "Gibson",
-            "Angular, offset body",
-            "The Explorer has a bold, angular outline and a distinctive "
-            "body that stands out from more traditional guitar designs.",
+            "Large, angular, asymmetrical body with extended points",
+            "The Gibson Explorer is known for its futuristic, sharply "
+            "angled outline. Its long points and broad body give it a much "
+            "more dramatic appearance than rounded or traditional guitar "
+            "shapes. The design first appeared in the late 1950s and later "
+            "became strongly associated with rock and heavier styles of "
+            "music. Its large silhouette makes it easy to recognize on "
+            "stage, while its solidbody construction gives it the familiar "
+            "feel of an electric guitar. Exact weight, pickups, and other "
+            "features vary between Explorer versions.",
             ["Rock", "Hard Rock", "Metal"]
         ),
         Guitar(
