@@ -1,3 +1,4 @@
+
 """Guitar Shape Explorer: a Drafter website about electric guitar designs."""
 
 from dataclasses import dataclass
@@ -6,15 +7,37 @@ from bakery import assert_equal
 from drafter import *
 
 set_website_title("Guitar Shape Explorer")
+
 set_site_information(
-    author="Michael Goslin",
+    author="Your Name",
+    description=(
+        "An interactive website where visitors can explore "
+        "different electric guitar body shapes, compare "
+        "guitars, and save their favorites."
+    ),
+    sources=(
+        "Drafter documentation and the guitar research "
+        "sources used for this project."
+    ),
+    planning=["planning.md"],
+    links=[
+        "https://github.com/YOUR-USERNAME/YOUR-REPOSITORY"
+    ]
+)
+
+hide_debug_information()
+set_website_framed(False)
+
+set_website_title("Guitar Shape Explorer")
+set_site_information(
+    author="Your Name",
     description=(
         "Explore electric guitar body shapes, learn about their designs, "
         "save favorites, compare models, and suggest guitars."
     ),
-    sources="Jackson Guitars, Gibson Guitars, Epiphone Guitars, Fender Guitars, PRS Guitars.",
+    sources="Add the sources you use to research guitar models and descriptions.",
     planning="",
-    links=[https://chatgpt.com/c/6af74490-c374-83ea-bebd-93b18f97d02b]
+    links=[]
 )
 
 
@@ -184,7 +207,7 @@ def catalog(state: State) -> Page:
         "more about its body design.\n"
     ]
     for guitar in state.guitars:
-        content.append(guitar.name + " â€” " + guitar.body_style + "\n")
+        content.append(guitar.name + " - " + guitar.body_style + "\n")
 
     guitar_names = get_guitar_names(state.guitars)
     if len(guitar_names) > 0:
@@ -279,7 +302,7 @@ def search(state: State, query: str = "") -> Page:
             content.append("Matching guitars:\n")
             for guitar in matches:
                 content.append(
-                    guitar.name + " â€” " + guitar.body_style + "\n"
+                    guitar.name + guitar.body_style + "\n"
                 )
     return Page(state, content)
 
@@ -298,7 +321,7 @@ def favorites(state: State) -> Page:
         for guitar in state.guitars:
             if guitar.name in state.favorites:
                 content.append(
-                    guitar.name + " â€” " + guitar.body_style + "\n"
+                    guitar.name + " - " + guitar.body_style + "\n"
                 )
         content.extend([
             "\nChoose a favorite to remove:",
@@ -470,3 +493,4 @@ assert_equal(
 
 
 start_server(make_initial_state())
+
