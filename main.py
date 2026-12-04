@@ -9,7 +9,7 @@ set_website_title("Guitar Shape Explorer")
 set_site_information(
     author="Michael Goslin",
     description=(
-        "Explore electric guitar body shapes, learn about their designs, "
+        "Explore electric guitar body shapes, learn about their designs, ",
         "save favorites, compare models, and suggest guitars."
     ),
     sources="Jackson Guitars, Gibson Guitars, Epiphone Guitars, Fender Guitars, PRS Guitars.",
