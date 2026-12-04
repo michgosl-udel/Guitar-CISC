@@ -14,7 +14,7 @@ set_site_information(
     ),
     sources="Jackson Guitars, Gibson Guitars, Epiphone Guitars, Fender Guitars, PRS Guitars.",
     planning="",
-    links=[https://chatgpt.com/c/6af74490-c374-83ea-bebd-93b18f97d02b]
+    links=["https://chatgpt.com/c/6af74490-c374-83ea-bebd-93b18f97d02b"]
 )
 
 
