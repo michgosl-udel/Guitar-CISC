@@ -9,7 +9,7 @@ set_website_title("Guitar Shape Explorer")
 set_site_information(
     author="Michael Goslin",
     description=(
-        "Explore electric guitar body shapes, learn about their designs, ",
+        "Explore electric guitar body shapes, learn about their designs, "
         "save favorites, compare models, and suggest guitars."
     ),
     sources="Jackson Guitars, Gibson Guitars, Epiphone Guitars, Fender Guitars, PRS Guitars.",
@@ -59,7 +59,6 @@ def make_initial_state() -> State:
         Guitar(
             "Flying V",
             "Gibson, Jackson, Dean, and Epiphone",
-            "V-shaped body",
             "Symmetrical V-shaped body with two long pointed wings",
             "The Flying V is built around two pointed wings that spread "
             "out from the center of the guitar to create its unmistakable "
@@ -75,7 +74,7 @@ def make_initial_state() -> State:
         ),
         Guitar(
             "Les Paul",
-            "Gibson, Schecter, and Epihpone",
+            "Gibson, Schecter, and Epiphone",
             "Single-cutaway, rounded body",
             "The Les Paul has a rounded body with one cutaway beside the "
             "neck, allowing the fretting hand to reach the upper part of "
@@ -143,7 +142,6 @@ def make_initial_state() -> State:
         Guitar(
             "Jazzmaster",
             "Fender",
-            "Offset-waist body",
             "Asymmetrical offset-waist body with a broad lower bout",
             "The Jazzmaster has an offset body, which means its upper and "
             "lower curves do not mirror each other. The waist sits at an "
@@ -161,8 +159,7 @@ def make_initial_state() -> State:
         Guitar(
             "Firebird",
             "Gibson",
-            "Reverse, angular body",
-             "Long, asymmetrical reverse body with swept-back points",
+            "Long, asymmetrical reverse body with swept-back points",
             "The Firebird stands out because its body has a long, swept-back "
             "outline that looks almost reversed compared with more familiar "
             "guitar shapes. Its extended points and flowing angles give it "
