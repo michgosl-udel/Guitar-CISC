@@ -43,7 +43,7 @@ def make_initial_state() -> State:
     guitars = [
         Guitar(
             "Explorer",
-            "Gibson",
+            "Gibson, Dean, Jackson, and Epiphone",
             "Large, angular, asymmetrical body with extended points",
             "The Gibson Explorer is known for its futuristic, sharply "
             "angled outline. Its long points and broad body give it a much "
@@ -58,58 +58,121 @@ def make_initial_state() -> State:
         ),
         Guitar(
             "Flying V",
-            "Gibson",
+            "Gibson, Jackson, Dean, and Epiphone",
             "V-shaped body",
-            "The Flying V is recognized by its two long wings that form a "
-            "V shape. Its design is especially recognizable on stage.",
+            "Symmetrical V-shaped body with two long pointed wings",
+            "The Flying V is built around two pointed wings that spread "
+            "out from the center of the guitar to create its unmistakable "
+            "V outline. The open space between the wings makes the shape "
+            "look very different from a rounded single-cutaway body. Gibson "
+            "introduced the design in the late 1950s as a forward-looking "
+            "electric guitar, and it later became a familiar sight in rock "
+            "and metal. The pointed body gives the instrument a strong "
+            "stage presence. Its unusual outline can also feel different "
+            "when playing while seated, depending on how the player "
+            "positions the guitar. Details vary among models and years.",
             ["Rock", "Hard Rock", "Metal"]
         ),
         Guitar(
             "Les Paul",
-            "Gibson",
+            "Gibson, Schecter, and Epihpone",
             "Single-cutaway, rounded body",
-            "The Les Paul has a thick, rounded body with one cutaway near "
-            "the neck. It is known for its classic look and full sound.",
+            "The Les Paul has a rounded body with one cutaway beside the "
+            "neck, allowing the fretting hand to reach the upper part of "
+            "the fingerboard. Many traditional versions have a mahogany "
+            "body, a carved maple top, and a set neck, although materials "
+            "and construction differ across models. Les Paul guitars are "
+            "often associated with a warm, full sound and strong sustain, "
+            "especially in versions fitted with humbucking pickups. The "
+            "body is generally thicker than the body of an SG, which gives "
+            "the two classic Gibson designs noticeably different shapes "
+            "and playing feels. The model is widely used in rock, blues, "
+            "jazz, and hard rock.",
             ["Rock", "Blues", "Jazz"]
         ),
         Guitar(
             "Stratocaster",
-            "Fender",
+            "Fender, Jackson, Schecter, and Ibanez",
             "Double-cutaway contoured body",
-            "The Stratocaster has two cutaways and smooth body contours. "
-            "The shape makes the upper frets easy to reach.",
+            "The Stratocaster has a double-cutaway body, meaning that "
+            "there are cutaways on both sides of the neck. The two rounded "
+            "horns give it a balanced outline and help the player reach "
+            "higher frets. Its body is sculpted with contours that rest "
+            "more comfortably against the player's arm and body than a "
+            "simple flat slab. Many familiar Stratocaster versions use "
+            "three pickups and a switching system that provides several "
+            "different sounds, although pickup layouts vary. The shape "
+            "became one of the most recognizable designs in electric "
+            "guitar history and is used across rock, blues, pop, country, "
+            "and funk.",
             ["Rock", "Blues", "Pop", "Country"]
         ),
         Guitar(
             "Telecaster",
             "Fender",
             "Single-cutaway slab body",
-            "The Telecaster has a simple, familiar outline with a flat "
-            "body and one cutaway.",
+            "The Telecaster is known for a straightforward body shape: "
+            "one cutaway, a relatively flat slab-like outline, and fewer "
+            "sculpted contours than a Stratocaster. This uncomplicated "
+            "design gives the guitar a clean, easily recognized profile. "
+            "Traditional Telecasters commonly use two pickups and a "
+            "simple control layout, producing a clear, bright sound that "
+            "is often described as having a sharp attack or country-style "
+            "twang. Different pickup and hardware options can change its "
+            "sound, so the Telecaster is not limited to one genre. It is "
+            "frequently heard in country, rock, blues, pop, and indie "
+            "music.",
             ["Country", "Rock", "Blues", "Pop"]
         ),
         Guitar(
             "SG",
-            "Gibson",
+            "Gibson, Epiphone, and LTD",
             "Double-cutaway, thin body",
-            "The SG has a thin body, two pointed horns, and deep cutaways "
-            "that provide access to the higher frets.",
+            "The SG has a slim body, two sharp upper horns, and deep "
+            "cutaways around the neck. Those cutaways leave plenty of room "
+            "for the player's hand to reach the higher frets. Its beveled "
+            "body edges and narrow waist create a sleek outline that looks "
+            "different from the thicker, rounded Les Paul. Classic SG "
+            "models are commonly made with a mahogany body and often use "
+            "humbucking pickups, though specifications vary. The thin "
+            "shape gives the guitar a less bulky feel for many players, "
+            "and its distinctive look has made it popular in rock, blues, "
+            "hard rock, and metal.",
             ["Rock", "Hard Rock", "Metal", "Blues"]
         ),
         Guitar(
             "Jazzmaster",
             "Fender",
             "Offset-waist body",
-            "The Jazzmaster has an offset waist that gives its body an "
-            "asymmetrical outline.",
+            "Asymmetrical offset-waist body with a broad lower bout",
+            "The Jazzmaster has an offset body, which means its upper and "
+            "lower curves do not mirror each other. The waist sits at an "
+            "angle instead of forming the balanced outline seen on a "
+            "Stratocaster or Telecaster. This gives the instrument a long, "
+            "smooth, slightly leaning silhouette. Fender originally "
+            "introduced the model as a different style of electric guitar, "
+            "but its distinctive outline later became especially familiar "
+            "in surf, alternative, and indie music. Traditional Jazzmasters "
+            "also have distinctive pickup and control arrangements, but "
+            "those features vary across modern versions. Its offset shape "
+            "is its most noticeable visual feature.",
             ["Jazz", "Surf Rock", "Alternative"]
         ),
         Guitar(
             "Firebird",
             "Gibson",
             "Reverse, angular body",
-            "The Firebird uses a long, swept-back outline that looks "
-            "different from many traditional guitar shapes.",
+             "Long, asymmetrical reverse body with swept-back points",
+            "The Firebird stands out because its body has a long, swept-back "
+            "outline that looks almost reversed compared with more familiar "
+            "guitar shapes. Its extended points and flowing angles give it "
+            "an automotive-inspired appearance. The original 1960s Firebird "
+            "designs were also known for distinctive construction and "
+            "mini-humbucker pickups, although later versions have used "
+            "different materials and features. The unusual shape makes the "
+            "Firebird easy to identify among other Gibson models. It is "
+            "often associated with blues and rock, but its sound and feel "
+            "depend on the specific version, pickups, and amplifier.",
             ["Rock", "Blues"]
         )
     ]
